@@ -1,0 +1,5 @@
+{
+  "name": "VNStock Value - Định giá Cổ phiếu Việt Nam",
+  "description": "Ứng dụng định giá cổ phiếu thị trường Việt Nam sử dụng nhiều phương pháp (P/E, P/B, DCF, Graham) và phân tích thông minh từ AI.",
+  "requestFramePermissions": []
+}
